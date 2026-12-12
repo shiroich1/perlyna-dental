@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Стоматологія Перлина у Києві - лікування зубів, імплантація, брекети, дитяча стоматологія. Запис онлайн.">
+    <title>Стоматологія «Перлина» | Київ</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- шапка -->
+<header class="header" id="top">
+    <div class="container header-inner">
+        <a href="#top" class="logo">
+            <img src="favicon.svg" alt="" width="34" height="34">
+            Перлина
+        </a>
+
+        <nav class="menu" id="menu">
+            <a href="#about">Про нас</a>
+            <a href="#services">Послуги</a>
+            <a href="#prices">Ціни</a>
+            <a href="#doctors">Лікарі</a>
+            <a href="#reviews">Відгуки</a>
+            <a href="#contacts">Контакти</a>
+        </nav>
+
+        <a href="tel:+380674125836" class="header-phone">+38 (067) 412-58-36</a>
+        <a href="#booking" class="btn btn-small header-btn">Записатися</a>
+
+        <button class="burger" id="burger" aria-label="Відкрити меню">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<!-- головний екран -->
+<section class="hero">
+    <div class="container hero-inner">
+        <div class="hero-text">
+            <p class="hero-top">Стоматологічна клініка у Києві з 2014 року</p>
+            <h1>Лікуємо зуби без страху і без болю</h1>
+            <p class="hero-descr">Терапія, імплантація, брекети та дитяча стоматологія в одному місці. Перша консультація з оглядом і планом лікування — безкоштовно.</p>
+            <div class="hero-btns">
+                <a href="#booking" class="btn">Записатися на прийом</a>
+                <a href="#prices" class="btn btn-outline">Ціни на послуги</a>
+            </div>
+            <div class="hero-facts">
+                <div><b>12</b> років працюємо</div>
+                <div><b>9</b> лікарів</div>
+                <div><b>15 000+</b> пацієнтів</div>
+            </div>
+        </div>
+        <div class="hero-img">
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=900&q=80" alt="Кабінет стоматології Перлина">
+            <div class="hero-badge">
+                <b>Пн–Сб</b>
+                <span>8:00 – 20:00</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- про нас -->
+<section class="about" id="about">
+    <div class="container about-inner">
+        <div class="about-img">
+            <img src="https://images.unsplash.com/photo-1777331903190-341a3dd0441b?w=800&q=80" alt="Лікар консультує пацієнта">
+        </div>
+        <div class="about-text">
+            <h2>Про клініку</h2>
+            <p>«Перлина» — це сімейна стоматологія на Лук'янівці. Ми починали з одного кабінету, а зараз у нас 5 крісел, власна рентген-лабораторія та дитячий кабінет.</p>
+            <p>Для нас головне, щоб пацієнт розумів, що з ним роблять і скільки це коштує. Тому план лікування ви отримуєте письмово ще до початку роботи.</p>
+
+            <ul class="plus-list">
+                <li>
+                    <h3>Гарантія до 5 років</h3>
+                    <p>На пломби, коронки та імпланти — письмова гарантія.</p>
+                </li>
+                <li>
+                    <h3>Без черг</h3>
+                    <p>Час бронюється під вас, нагадування приходить у Viber.</p>
+                </li>
+                <li>
+                    <h3>Сучасне обладнання</h3>
+                    <p>3D-томограф, мікроскоп, цифрові зліпки.</p>
+                </li>
+                <li>
+                    <h3>Для всієї родини</h3>
+                    <p>Окремий дитячий кабінет і лікування під седацією.</p>
+                </li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- послуги -->
+<section class="services" id="services">
+    <div class="container">
+        <h2>Наші послуги</h2>
+        <p class="subtitle">Оберіть напрямок, щоб подивитися детальніше</p>
+
+        <div class="tabs" id="tabs">
+            <button class="tab active" data-cat="all">Усі</button>
+            <button class="tab" data-cat="ther">Терапія</button>
+            <button class="tab" data-cat="surg">Хірургія</button>
+            <button class="tab" data-cat="orth">Ортодонтія</button>
+            <button class="tab" data-cat="kids">Дитяча</button>
+            <button class="tab" data-cat="esth">Естетика</button>
+        </div>
+
+        <div class="services-list" id="servicesList">
+            <!-- картки додаються через js -->
+        </div>
+    </div>
+</section>
+
+<!-- ціни -->
+<section class="prices" id="prices">
+    <div class="container prices-inner">
+        <div class="prices-left">
+            <h2>Ціни</h2>
+            <p class="subtitle">Ціни в гривнях, актуальні на грудень 2026. Точну вартість лікар скаже після огляду.</p>
+
+            <input type="text" class="search" id="search" placeholder="Пошук послуги, наприклад «пломба»">
+
+            <table class="price-table">
+                <thead>
+                    <tr>
+                        <th>Послуга</th>
+                        <th>Ціна, грн</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody id="priceTable"></tbody>
+            </table>
+            <p class="not-found" id="notFound">Нічого не знайдено :(</p>
+        </div>
+
+        <div class="calc" id="calc">
+            <h3>Калькулятор</h3>
+            <p class="calc-hint">Натисніть «+» біля послуги, щоб порахувати приблизну суму</p>
+            <ul id="calcList"></ul>
+            <div class="calc-total">
+                Разом: <b id="total">0 грн</b>
+            </div>
+            <p class="calc-sale" id="sale">Знижка 10% від 10 000 грн вже врахована!</p>
+            <div class="calc-btns">
+                <button class="btn btn-outline btn-small" id="clearCalc">Очистити</button>
+                <a href="#booking" class="btn btn-small" id="calcBook">Записатися</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- галерея -->
+<section class="gallery">
+    <div class="container">
+        <h2>Як у нас</h2>
+        <div class="gallery-grid">
+            <img src="https://images.unsplash.com/photo-1762625570087-6d98fca29531?w=700&q=80" alt="Зона очікування">
+            <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=700&q=80" alt="Стоматологічне крісло">
+            <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=700&q=80" alt="Лікар дивиться знімки">
+            <img src="https://images.unsplash.com/photo-1643660526741-094639fbe53a?w=700&q=80" alt="Кабінет">
+        </div>
+    </div>
+</section>
+
+<!-- лікарі -->
+<section class="doctors" id="doctors">
+    <div class="container">
+        <h2>Наші лікарі</h2>
+        <div class="doctors-list" id="doctorsList"></div>
+    </div>
+</section>
+
+<!-- відгуки -->
+<section class="reviews" id="reviews">
+    <div class="container">
+        <h2>Відгуки пацієнтів</h2>
+        <div class="reviews-slider">
+            <button class="arrow" id="prevReview" aria-label="Попередній">&#8249;</button>
+            <div class="review-box" id="reviewBox"></div>
+            <button class="arrow" id="nextReview" aria-label="Наступний">&#8250;</button>
+        </div>
+        <div class="dots" id="dots"></div>
+    </div>
+</section>
+
+<!-- запис -->
+<section class="booking" id="booking">
+    <div class="container booking-inner">
+        <div class="booking-text">
+            <h2>Запис на прийом</h2>
+            <p>Залиште заявку і адміністратор передзвонить вам протягом 15 хвилин (у робочий час), щоб підтвердити запис.</p>
+            <p>Або зателефонуйте нам:</p>
+            <a href="tel:+380674125836" class="big-phone">+38 (067) 412-58-36</a>
+
+            <div class="my-visits" id="myVisits">
+                <h3>Ваші заявки</h3>
+                <ul id="visitsList"></ul>
+            </div>
+        </div>
+
+        <form class="form" id="form" novalidate>
+            <div class="field">
+                <label for="name">Ваше ім'я *</label>
+                <input type="text" id="name" placeholder="Олена">
+                <span class="error"></span>
+            </div>
+
+            <div class="field">
+                <label for="phone">Телефон *</label>
+                <input type="tel" id="phone" placeholder="+38 (0__) ___-__-__">
+                <span class="error"></span>
+            </div>
+
+            <div class="field">
+                <label for="service">Послуга</label>
+                <select id="service">
+                    <option>Консультація (безкоштовно)</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="doctor">Лікар</label>
+                <select id="doctor">
+                    <option>Будь-який вільний</option>
+                </select>
+            </div>
+
+            <div class="field half">
+                <label for="date">Дата *</label>
+                <input type="date" id="date">
+                <span class="error"></span>
+            </div>
+
+            <div class="field half">
+                <label>Час *</label>
+                <div class="times" id="times"></div>
+                <span class="error" id="timeError"></span>
+            </div>
+
+            <div class="field">
+                <label for="comment">Коментар</label>
+                <textarea id="comment" rows="3" placeholder="Що турбує? Наприклад: болить зуб знизу зліва"></textarea>
+            </div>
+
+            <label class="checkbox">
+                <input type="checkbox" id="agree">
+                Погоджуюсь на обробку персональних даних
+            </label>
+            <span class="error" id="agreeError"></span>
+
+            <button type="submit" class="btn btn-full">Надіслати заявку</button>
+        </form>
+    </div>
+</section>
+
+<!-- питання -->
+<section class="faq" id="faq">
+    <div class="container faq-inner">
+        <h2>Часті питання</h2>
+        <div id="faqList"></div>
+    </div>
+</section>
+
+<!-- контакти -->
+<section class="contacts" id="contacts">
+    <div class="container contacts-inner">
+        <div>
+            <h2>Контакти</h2>
+            <table class="contacts-table">
+                <tr><td>Адреса:</td><td>м. Київ, вул. Січових Стрільців, 14<br>(5 хв від м. «Лук'янівська»)</td></tr>
+                <tr><td>Телефон:</td><td><a href="tel:+380674125836">+38 (067) 412-58-36</a></td></tr>
+                <tr><td>Email:</td><td>perlyna.dent@ukr.net</td></tr>
+                <tr><td>Графік:</td><td>Пн–Пт: 8:00–20:00<br>Сб: 9:00–16:00<br>Нд: вихідний</td></tr>
+            </table>
+            <p class="open-status" id="openStatus"></p>
+        </div>
+        <div class="map">
+            <iframe src="https://maps.google.com/maps?q=%D0%BC%D0%B5%D1%82%D1%80%D0%BE%20%D0%9B%D1%83%D0%BA%27%D1%8F%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0%20%D0%9A%D0%B8%D1%97%D0%B2&z=15&output=embed" loading="lazy" title="Карта"></iframe>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <p>© 2026 Стоматологія «Перлина»</p>
+        <p>Сайт створено в рамках навчальної практики</p>
+    </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Нагору">&#8593;</button>
+
+<!-- вікно після запису -->
+<div class="modal" id="modal">
+    <div class="modal-box">
+        <span class="modal-close" id="modalClose">&times;</span>
+        <h3>Дякуємо, заявку прийнято!</h3>
+        <p id="modalText"></p>
+        <button class="btn" id="modalOk">Добре</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
